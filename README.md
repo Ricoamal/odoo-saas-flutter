@@ -577,6 +577,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ by the Odoo SaaS Team**
+**Made by MICT Labs www.odoo.co.ke**
 
 *This project is actively maintained and updated regularly. For the latest updates, please check our [releases page](https://github.com/your-username/odoo-saas-flutter/releases).*
